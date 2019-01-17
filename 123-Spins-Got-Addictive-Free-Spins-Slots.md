@@ -16,5 +16,5 @@ Yes, they do! 123 Spins welcomes you with the grandest offers ever like you can 
 
  For the newcomers, they have doubled up cash back offer available as a token of care. If you are a new player, you will be automatically selected for having at least 1% of double cash backs, daily; and if you become a legend within the first month, then you can get up to 20% of it!
 
-If you wish to find and know more about these amazing offers of , then why don’t you pay them a visit right now! They have a lot more in their store which is nonetheless the best deals you can ever receive. Hurry, they will be eagerly waiting for you to join them! 
+If you wish to find and know more about these amazing offers of [free spins slots](https://www.123spins.com/) , then why don’t you pay them a visit right now! They have a lot more in their store which is nonetheless the best deals you can ever receive. Hurry, they will be eagerly waiting for you to join them! 
 
