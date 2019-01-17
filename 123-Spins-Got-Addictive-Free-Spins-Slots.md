@@ -1,6 +1,6 @@
 Hello, slot lovers! Are you looking for **free spins slots** for yourself? If yes, we have a great news for you! We have found out the paradise of slot machines named 123 Spins. Offering you the most wonderful experience of each and every popular slot games that has ever been created, packed at one place, in this particular casino hub! There are also awesome offers and bonuses available that you can win. Moreover, you will always be welcome to stay tuned to their promotional page to grab the latest offers! 
 
-http://123spins.co.uk/images/123-Spins-Got-Addictive-Free-Spins-Slots.jpg
+![](http://123spins.co.uk/images/123-Spins-Got-Addictive-Free-Spins-Slots.jpg)
 
 **Who are 123 Spins?**
 
@@ -16,5 +16,5 @@ Yes, they do! 123 Spins welcomes you with the grandest offers ever like you can 
 
  For the newcomers, they have doubled up cash back offer available as a token of care. If you are a new player, you will be automatically selected for having at least 1% of double cash backs, daily; and if you become a legend within the first month, then you can get up to 20% of it!
 
-If you wish to find and know more about these amazing offers of **free spins slots**, then why don’t you pay them a visit right now! They have a lot more in their store which is nonetheless the best deals you can ever receive. Hurry, they will be eagerly waiting for you to join them! 
+If you wish to find and know more about these amazing offers of , then why don’t you pay them a visit right now! They have a lot more in their store which is nonetheless the best deals you can ever receive. Hurry, they will be eagerly waiting for you to join them! 
 
